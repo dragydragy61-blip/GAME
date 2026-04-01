@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Runner Mini App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hud">
+      <div class="hud-item">Очки: <span id="score">0</span></div>
+      <div class="hud-item">Рекорд: <span id="best">0</span></div>
+      <button id="restartBtn" class="btn hidden">Играть снова</button>
+    </header>
+
+    <main class="game-wrap">
+      <canvas id="gameCanvas" width="360" height="640" aria-label="Runner game"></canvas>
+      <div id="overlay" class="overlay">
+        <h1>Mini Runner</h1>
+        <p>Оббегай препятствия, как в Subway.</p>
+        <p class="hint">Свайпы / стрелки: влево-вправо, вверх - прыжок, вниз - присесть.</p>
+        <button id="startBtn" class="btn">Старт</button>
+      </div>
+    </main>
+
+    <footer class="controls">
+      <button data-action="left" class="control-btn">◀</button>
+      <button data-action="jump" class="control-btn">⤒</button>
+      <button data-action="duck" class="control-btn">⤓</button>
+      <button data-action="right" class="control-btn">▶</button>
+    </footer>
+  </div>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
